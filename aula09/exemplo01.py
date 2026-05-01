@@ -1,0 +1,35 @@
+def dobro(x):
+    return x * 2 
+
+
+def triplo(x):
+    return x * 3
+
+
+def quadrado(x):
+    return x * x
+
+
+def metade(x):
+    return x / 2
+
+
+n = int(input('Informe um número: '))
+
+print(' MENU DE OPÇÕES \n1 - Dobro\n2 - Triplp\n3 - Quadrado\n4 - Metade')
+opcao = int(input('Escolha uma opção: '))
+
+match opcao:
+    case 1:
+        resposta = dobro(n)
+    case 2:
+        resposta = triplo(n)
+    case 3:
+        resposta = quadrado(n)
+    case 4:
+        resposta = metade(n)
+    case _:
+        print('Opção Inválida')
+
+
+print(f'Resultado: {resposta}')
